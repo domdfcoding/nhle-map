@@ -5096,7 +5096,7 @@ var listedBuildings3590499840 = [
 [54.0320855841, -2.8032523946, 1219846, "MAIN BUILDING AT ROYAL ALBERT FARM, ROYAL ALBERT HOSPITAL", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1219846"],
 [54.0327284136, -2.802547215, 1219861, "LODGE TO ROYAL ALBERT HOSPITAL", "II", "Mon, 30 Nov 1970", "https://historicengland.org.uk/listing/the-list/list-entry/1219861"],
 [54.0320653675, -2.8035878874, 1219893, "WESTERN RANGE OF BUILDINGS AT ROYAL ALBERT FARM, ROYAL ALBERT HOSPITAL", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1219893"],
-[54.0466964357, -2.7929048651, 1219944, "CATHEDRAL SCHOOL INCLUDING ATTACHED WALL, RILINGS AND DOORWAY", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1219944"],
+[54.0466964357, -2.7929048651, 1219944, "Cathedral School Including Attached Wall, Railings and Doorway", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1219944"],
 [54.0496258684, -2.7916319218, 1219976, "BATH HOUSE", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1219976"],
 [54.0510869031, -2.8030697926, 1220003, "THE THREE MARINERS PUBLIC HOUSE", "II", "Wed, 18 Feb 1970", "https://historicengland.org.uk/listing/the-list/list-entry/1220003"],
 [54.0475321408, -2.7983160547, 1220062, "25, BROCK STREET", "II", "Mon, 13 Mar 1995", "https://historicengland.org.uk/listing/the-list/list-entry/1220062"],
