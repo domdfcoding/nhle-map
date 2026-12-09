@@ -16598,7 +16598,7 @@ var listedBuildings3922140260 = [
 [52.3240215336, -2.3944898334, 1329945, "THE SNEAD", "II", "Tue, 27 May 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1329945"],
 [52.329637228, -2.4086417201, 1329951, "LOWER HOLLIN FARMHOUSE", "II", "Tue, 27 May 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1329951"],
 [52.9877405406, -2.4987291505, 1330132, "THE LYMES", "II", "Thu, 12 Jan 1967", "https://historicengland.org.uk/listing/the-list/list-entry/1330132"],
-[52.9868824741, -2.5112492646, 1330133, "GREENBANK", "II", "Tue, 10 Jun 1952", "https://historicengland.org.uk/listing/the-list/list-entry/1330133"],
+[52.9868824741, -2.5112492646, 1330133, "Green Bank", "II", "Tue, 10 Jun 1952", "https://historicengland.org.uk/listing/the-list/list-entry/1330133"],
 [52.9895503004, -2.5067436678, 1330134, "28, STAFFORD STREET", "II", "Fri, 04 May 1979", "https://historicengland.org.uk/listing/the-list/list-entry/1330134"],
 [52.9924809262, -2.6155479388, 1330135, "SOUTHERN RANGE OF SERVICE BUILDINGS", "II", "Mon, 19 May 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1330135"],
 [52.9929244585, -2.6158328335, 1330136, "SUNDIAL AND BASE CIRCA 5 YARDS TO SOUTH EAST OF COMBERMERE ABBEY", "II", "Mon, 19 May 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1330136"],
