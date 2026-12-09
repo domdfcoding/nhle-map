@@ -14428,7 +14428,7 @@ var listedBuildings715690407 = [
 [52.9926664518, -1.2415905257, 1248173, "THE LAKE BRIDGE", "II", "Wed, 09 Sep 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1248173"],
 [52.9939664608, -1.2340290036, 1248177, "GOTHIC SUMMERHOUSE AT NUMBER 9 THE YEWS", "II*", "Thu, 13 Oct 1966", "https://historicengland.org.uk/listing/the-list/list-entry/1248177"],
 [52.9951382596, -1.2345297379, 1248182, "CHURCH OF ST PATRICK", "II*", "Thu, 13 Oct 1966", "https://historicengland.org.uk/listing/the-list/list-entry/1248182"],
-[52.9950746739, -1.2344265662, 1248183, "2 HEADSTONES 1 METRES SOUTH OF CHANCEL AT CHURCH OF ST PATRICK", "II", "Wed, 09 Sep 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1248183"],
+[52.9950473591, -1.2343395824, 1248183, "2 HEADSTONES 1 METRES SOUTH OF CHANCEL AT CHURCH OF ST PATRICK", "II", "Wed, 09 Sep 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1248183"],
 [52.995481623, -1.233406182, 1248184, "1, NOTTINGHAM ROAD", "II", "Tue, 21 Nov 1978", "https://historicengland.org.uk/listing/the-list/list-entry/1248184"],
 [52.9954356297, -1.2332431004, 1248185, "3, NOTTINGHAM ROAD", "II", "Tue, 21 Nov 1978", "https://historicengland.org.uk/listing/the-list/list-entry/1248185"],
 [52.9320858277, -1.2653292063, 1248186, "106-112, NOTTINGHAM ROAD", "II", "Wed, 04 Dec 1974", "https://historicengland.org.uk/listing/the-list/list-entry/1248186"],

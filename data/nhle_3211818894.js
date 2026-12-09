@@ -2042,7 +2042,7 @@ var listedBuildings3211818894 = [
 [53.1120269351, -1.6746727166, 1109488, "TITHE FARMHOUSE", "II", "Tue, 11 Oct 1983", "https://historicengland.org.uk/listing/the-list/list-entry/1109488"],
 [53.0172297626, -1.7333105044, 1109489, "5, ST JOHN'S STREET", "II", "Wed, 06 May 1970", "https://historicengland.org.uk/listing/the-list/list-entry/1109489"],
 [53.0174352078, -1.732727889, 1109490, "13, ST JOHN'S STREET", "II", "Thu, 14 Feb 1974", "https://historicengland.org.uk/listing/the-list/list-entry/1109490"],
-[53.0179293558, -1.7314468229, 1109491, "29, ST JOHN'S STREET", "II", "Thu, 14 Feb 1974", "https://historicengland.org.uk/listing/the-list/list-entry/1109491"],
+[53.0179293558, -1.7314468229, 1109491, "25 to 29 St John Street", "II", "Thu, 14 Feb 1974", "https://historicengland.org.uk/listing/the-list/list-entry/1109491"],
 [53.0180324568, -1.7311936355, 1109492, "SWISS COTTAGE", "II", "Thu, 14 Feb 1974", "https://historicengland.org.uk/listing/the-list/list-entry/1109492"],
 [53.018268938, -1.7307824064, 1109493, "45, ST JOHN'S STREET", "II", "Wed, 06 May 1970", "https://historicengland.org.uk/listing/the-list/list-entry/1109493"],
 [53.0183357034, -1.7306331569, 1109494, "47 AND 49, ST JOHN'S STREET", "II", "Wed, 06 May 1970", "https://historicengland.org.uk/listing/the-list/list-entry/1109494"],

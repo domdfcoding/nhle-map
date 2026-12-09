@@ -5659,7 +5659,7 @@ var listedBuildings2784490156 = [
 [50.5946136583, -3.6728930659, 1165783, "KING OF PRUSSIA INN", "II", "Thu, 03 Jul 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1165783"],
 [50.5972455832, -3.6768722183, 1165795, "BOVEY STONE, IN GARDEN WALL OF CROSS COTTAGE ABOUT 7 METRES SOUTH-EAST OF FURZELEIGH LANE", "II", "Tue, 04 Apr 1978", "https://historicengland.org.uk/listing/the-list/list-entry/1165795"],
 [50.7020715727, -3.5624746697, 1165824, "LAKE CHEST TOMB ABOUT 17M SOUTH WEST OF THE TOWER OF THE CHURCH OF ST. IDA", "II", "Thu, 12 Feb 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1165824"],
-[50.3014604056, -3.874000169, 1165835, "GLEN COTTAGE", "II", "Thu, 25 Jan 1990", "https://historicengland.org.uk/listing/the-list/list-entry/1165835"],
+[50.3014604056, -3.874000169, 1165835, "Bramble Cottage,", "II", "Thu, 25 Jan 1990", "https://historicengland.org.uk/listing/the-list/list-entry/1165835"],
 [50.7020702443, -3.5625737561, 1165839, "LESTER PEDESTAL MEMORIAL ABOUT 19M SOUTH WEST OF TOWER OF THE CHURCH OF ST. IDA", "II", "Thu, 12 Feb 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1165839"],
 [50.7036629807, -3.5584772552, 1165847, "9, HIGH STREET", "II", "Thu, 12 Feb 1987", "https://historicengland.org.uk/listing/the-list/list-entry/1165847"],
 [50.6735612741, -3.4043183691, 1165857, "BALLYMANS", "II", "Mon, 21 Apr 1986", "https://historicengland.org.uk/listing/the-list/list-entry/1165857"],
