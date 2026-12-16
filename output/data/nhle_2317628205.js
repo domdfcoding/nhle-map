@@ -5603,7 +5603,7 @@ var listedBuildings2317628205 = [
 [50.8355104935, -0.778004199, 1354303, "CITY CLUB", "II", "Wed, 05 Jul 1950", "https://historicengland.org.uk/listing/the-list/list-entry/1354303"],
 [50.8358242768, -0.7779107932, 1354304, "18, NORTH PALLANT", "II", "Wed, 05 Jul 1950", "https://historicengland.org.uk/listing/the-list/list-entry/1354304"],
 [50.836682324, -0.7791239195, 1354305, "2, NORTH STREET", "II", "Fri, 08 Oct 1971", "https://historicengland.org.uk/listing/the-list/list-entry/1354305"],
-[50.8404021709, -0.7762288594, 1354306, "1-1A, FRANKLIN PLACE (See details for further address information)", "II", "Fri, 08 Oct 1971", "https://historicengland.org.uk/listing/the-list/list-entry/1354306"],
+[50.8404021709, -0.7762288594, 1354306, "1-41 Franklin Place", "II", "Fri, 08 Oct 1971", "https://historicengland.org.uk/listing/the-list/list-entry/1354306"],
 [50.8342384791, -0.7759072944, 1354307, "FRIARY CLOSE", "II", "Fri, 16 Jul 1971", "https://historicengland.org.uk/listing/the-list/list-entry/1354307"],
 [50.8394021316, -0.7777746985, 1354308, "PRIORY HOUSE (THE SHIP HOTEL ANNEXE)", "II", "Wed, 05 Jul 1950", "https://historicengland.org.uk/listing/the-list/list-entry/1354308"],
 [50.8362747493, -0.7728432762, 1354309, "13, THE HORNET", "II", "Fri, 08 Oct 1971", "https://historicengland.org.uk/listing/the-list/list-entry/1354309"],
