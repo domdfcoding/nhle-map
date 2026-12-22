@@ -6455,7 +6455,7 @@ var listedBuildings441311815 = [
 [52.096213666, 0.2750662625, 1162622, "1716 HOUSE", "II", "Wed, 22 Nov 1967", "https://historicengland.org.uk/listing/the-list/list-entry/1162622"],
 [52.0966639474, 0.2754979896, 1162637, "CLARE HOUSE", "II", "Wed, 22 Nov 1967", "https://historicengland.org.uk/listing/the-list/list-entry/1162637"],
 [52.0970215744, 0.2760710146, 1162658, "BULL HOUSE", "II", "Wed, 22 Nov 1967", "https://historicengland.org.uk/listing/the-list/list-entry/1162658"],
-[52.3640401578, 0.0197127155, 1162665, "WAVERLY COTTAGE", "II", "Thu, 04 Nov 1982", "https://historicengland.org.uk/listing/the-list/list-entry/1162665"],
+[52.3635728512, 0.0143382531, 1162665, "WAVERLY COTTAGE", "II", "Thu, 04 Nov 1982", "https://historicengland.org.uk/listing/the-list/list-entry/1162665"],
 [52.3636250732, 0.0171674979, 1162667, "DODDINGTON COTTAGE", "II", "Thu, 04 Nov 1982", "https://historicengland.org.uk/listing/the-list/list-entry/1162667"],
 [52.2413174773, 0.0187948205, 1162673, "ICEHOUSE, AT REAR OF COUNTRY KENNELS", "II", "Fri, 31 May 1985", "https://historicengland.org.uk/listing/the-list/list-entry/1162673"],
 [52.3660512131, 0.0056446105, 1162676, "PORCH OF ORIGINAL CHURCH OF ST HELEN", "II", "Fri, 30 May 1958", "https://historicengland.org.uk/listing/the-list/list-entry/1162676"],
