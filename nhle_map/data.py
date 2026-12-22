@@ -316,7 +316,11 @@ def download_welsh_data(output_directory: PathLike) -> None:
 				elif key == "SAMNumber":
 					feature_properties["ListEntry"] = value
 				elif key in {"Report", "report_en"}:
-					feature_properties["hyperlink"] = value
+					feature_properties["hyperlink"] = re.sub(
+							r"https://cadwpublicapifrontdoor-[a-zA-Z0-9]+.[a-zA-Z0-9]+.azurefd.net",
+							"http://cadwpublic-api.azurewebsites.net",
+							value,
+							)
 				elif key in {"Report_welsh", "report_cy"}:
 					feature_properties["hyperlink_welsh"] = value
 				elif key == "grade_gradd":
