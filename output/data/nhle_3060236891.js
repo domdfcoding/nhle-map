@@ -6303,7 +6303,7 @@ var listedBuildings3060236891 = [
 [50.6766327194, -1.0937360052, 1268494, "THE CHAPEL, BEMBRIDGE SCHOOL", "II", "Thu, 09 May 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268494"],
 [50.9857044599, -1.5013396292, 1268501, "BATH HOUSE", "II", "Tue, 16 Apr 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268501"],
 [50.8943868389, -1.1912720256, 1268502, "MAYLES", "II", "Tue, 16 Apr 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268502"],
-[50.9347776827, -1.3763072365, 1268516, "SLUICE BRIDGE AT SOUTH OF SALMON POOL", "II", "Mon, 22 Jan 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268516"],
+[50.9348918878, -1.3759738795, 1268516, "SLUICE BRIDGE AT SOUTH OF SALMON POOL", "II", "Mon, 22 Jan 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268516"],
 [50.9354016607, -1.3766733569, 1268517, "FISH HOUSE AT WEST OF SALMON POOL", "II", "Mon, 22 Jan 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1268517"],
 [50.8923234695, -1.9227404067, 1271211, "ROSE COTTAGE", "II", "Wed, 14 Feb 2001", "https://historicengland.org.uk/listing/the-list/list-entry/1271211"],
 [50.5880806401, -1.2824572474, 1271539, "LARKRISE", "II", "Mon, 22 Jan 1996", "https://historicengland.org.uk/listing/the-list/list-entry/1271539"],
