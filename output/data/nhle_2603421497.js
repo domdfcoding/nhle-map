@@ -703,7 +703,7 @@ var listedBuildings2603421497 = [
 [51.125925328, 1.3153471355, 1069528, "40, CASTLE STREET", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069528"],
 [51.1325058631, 1.3062831281, 1069529, "52, CHARLTON GREEN", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069529"],
 [51.1443243052, 1.2772550874, 1069530, "WEEFORD", "II", "Thu, 30 Jun 1949", "https://historicengland.org.uk/listing/the-list/list-entry/1069530"],
-[51.1440913391, 1.2765807764, 1069531, "IVY COTTAGE", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069531"],
+[51.1440973946, 1.2765504639, 1069531, "12 Common Lane and 66 River Street", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069531"],
 [51.1254100603, 1.315753329, 1069532, "CASTLE INN", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069532"],
 [51.1258430038, 1.32426087, 1069533, "7, EAST CLIFF TERRACE", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069533"],
 [51.1258487343, 1.3243756361, 1069534, "8,9 AND 10, EAST CLIFF TERRACE", "II", "Mon, 17 Dec 1973", "https://historicengland.org.uk/listing/the-list/list-entry/1069534"],
